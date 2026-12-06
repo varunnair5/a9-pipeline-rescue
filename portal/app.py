@@ -111,8 +111,8 @@ def logout():
     session.clear()
     return redirect(url_for("login"))
 
-@app.route("/healthz")
-def healthz():
+@app.route("/health")
+def health():
     return {"status": "ok", "host": HOST, "target": TARGET}
 
 if __name__ == "__main__":
